@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order - Sakhila Cafe</title>
+  </head>
+  <body>
+    <header>
+      <h1>Order Your Favorite Coffee ☕</h1>
+      <nav>
+        <a href="index.html">Home</a> | <a href="about.html">About</a> |
+        <a href="order.html">Order</a>
+      </nav>
+    </header>
+
+    <hr />
+
+    <!-- ORDER BANNER -->
+    <img
+      src="https://images.pexels.com/photos/374885/pexels-photo-374885.jpeg"
+      width="100%"
+      height="280"
+    />
+
+    <h2>Choose Your Coffee</h2>
+
+    <!-- COFFEE OPTIONS WITH IMAGES -->
+    <img
+      src="https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg"
+      width="200"
+    />
+    <img
+      src="https://images.pexels.com/photos/374885/pexels-photo-374885.jpeg"
+      width="200"
+    />
+    <img
+      src="https://images.pexels.com/photos/585750/pexels-photo-585750.jpeg"
+      width="200"
+    />
+
+    <form>
+      <h2>Customer Details</h2>
+
+      <label>Name:</label>
+      <input type="text" required /><br /><br />
+
+      <label>Phone:</label>
+      <input type="text" maxlength="10" /><br /><br />
+
+      <label>Address:</label>
+      <textarea></textarea><br /><br />
+
+      <h2>Order Details</h2>
+
+      <label>Coffee Type:</label>
+      <select>
+        <option>Espresso</option>
+        <option>Cappuccino</option>
+        <option>Latte</option>
+        <option>Mocha</option></select
+      ><br /><br />
+
+      <label>Quantity:</label>
+      <input type="number" min="1" max="10" /><br /><br />
+
+      <label>Payment:</label>
+      <input type="radio" name="pay" /> Cash
+      <input type="radio" name="pay" /> Online<br /><br />
+
+      <button type="submit">Place Order</button>
+    </form>
+
+    <footer>
+      <hr />
+      <p>© 2026 Sakhila Cafe</p>
+    </footer>
+  </body>
+</html>
