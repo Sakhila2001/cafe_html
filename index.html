@@ -1,76 +1,135 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sakhila Cafe - Home</title>
+    <title>Sakhila Cafe | Home</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
     <header>
-      <h1>☕ Sakhila Cafe</h1>
-      <nav>
-        <a href="index.html">Home</a> | <a href="about.html">About</a> |
-        <a href="order.html">Order</a>
-      </nav>
+      <div class="container">
+        <div class="header-inner">
+          <h1>☕ Sakhila Cafe</h1>
+          <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="order.html">Order</a>
+          </nav>
+        </div>
+      </div>
     </header>
 
-    <hr />
+    <main>
+      <div class="container">
+        <!-- Hero Section -->
+        <section class="hero">
+          <img
+            src="https://cms.altitudehimalaya.com/media/Blog/Food/java.jpg?auto=compress&cs=tinysrgb&w=1600"
+            alt="Cafe interior"
+            class="hero-img"
+          />
+          <div class="hero-text">
+            <h2>Welcome to Our Cafe</h2>
+            <p>
+              Fresh coffee, tasty snacks, and a relaxing environment for
+              everyone.
+            </p>
+          </div>
+        </section>
 
-    <!-- HERO IMAGE -->
-    <img src="cafe.jpg" width="100%" height="300" />
+        <!-- Popular Drinks -->
+        <section>
+          <h2>Popular Drinks</h2>
+          <div class="card-grid">
+            <div class="card">
+              <!-- <img
+                src="https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=500"
+                alt="Espresso"
+              /> -->
+              <img
+                src="https://www.beach-garden.com/wp-content/uploads/2021/07/espresso-300x200.jpeg"
+                alt="Espresso"
+              />
+              <h3>Espresso</h3>
+            </div>
+            <div class="card">
+              <!-- <img
+                src="https://images.pexels.com/photos/374885/pexels-photo-374885.jpeg?auto=compress&cs=tinysrgb&w=500"
+                alt="Cappuccino"
+              /> -->
+              <img
+                src="https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=500"
+                alt="Cappuccino"
+              />
+              <h3>Cappuccino</h3>
+            </div>
+            <div class="card">
+              <img
+                src="https://myeverydaytable.com/wp-content/uploads/2025/04/Latte_0_7-1024x683.jpg"
+                alt="Latte"
+              />
+              <h3>Latte</h3>
+            </div>
+          </div>
+        </section>
 
-    <h2>Welcome to Our Cafe</h2>
-    <p>Fresh coffee, tasty snacks, and a relaxing environment for everyone.</p>
+        <!-- Menu Preview -->
+        <section>
+          <h2>Our Menu Preview</h2>
+          <table class="menu-table">
+            <thead>
+              <tr>
+                <th>Item</th>
+                <th>Price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Espresso</td>
+                <td>Rs.150</td>
+              </tr>
+              <tr>
+                <td>Cappuccino</td>
+                <td>Rs.200</td>
+              </tr>
+              <tr>
+                <td>Latte</td>
+                <td>Rs.220</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
 
-    <h2>Popular Drinks</h2>
-
-    <img
-      src="https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg"
-      width="250"
-    />
-    <img
-      src="https://images.pexels.com/photos/374885/pexels-photo-374885.jpeg"
-      width="250"
-    />
-    <img
-      src="https://images.pexels.com/photos/585750/pexels-photo-585750.jpeg"
-      width="250"
-    />
-
-    <h2>Our Menu Preview</h2>
-
-    <table>
-      <tr>
-        <th>Item</th>
-        <th>Price</th>
-      </tr>
-      <tr>
-        <td>Espresso</td>
-        <td>Rs.150</td>
-      </tr>
-      <tr>
-        <td>Cappuccino</td>
-        <td>Rs.200</td>
-      </tr>
-      <tr>
-        <td>Latte</td>
-        <td>Rs.220</td>
-      </tr>
-    </table>
-
-    <h2>Cafe Atmosphere</h2>
-    <img
-      src="https://images.pexels.com/photos/260922/pexels-photo-260922.jpeg"
-      width="300"
-    />
-    <img
-      src="https://images.pexels.com/photos/6267/menu-restaurant-vintage-table.jpg"
-      width="300"
-    />
+        <!-- Cafe Atmosphere -->
+        <section>
+          <h2>Cafe Atmosphere</h2>
+          <div class="card-grid">
+            <div class="card">
+              <img
+                src="https://images.pexels.com/photos/260922/pexels-photo-260922.jpeg?auto=compress&cs=tinysrgb&w=500"
+                alt="Cozy corner"
+              />
+            </div>
+            <div class="card">
+              <img
+                src="https://images.pexels.com/photos/6267/menu-restaurant-vintage-table.jpg?auto=compress&cs=tinysrgb&w=500"
+                alt="Vintage table"
+              />
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
 
     <footer>
-      <hr />
-      <p>© 2026 Sakhila Cafe | Made with ☕ love</p>
+      <div class="container">
+        <p>© 2026 Sakhila Cafe | Made with ☕ love</p>
+      </div>
     </footer>
   </body>
 </html>
