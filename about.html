@@ -91,6 +91,61 @@
         object-fit: cover;
         border-radius: 16px;
       }
+      @media (max-width: 768px) {
+        .container {
+          padding: 0 20px;
+        }
+
+        h2 {
+          font-size: 1.5rem;
+          margin-top: 32px;
+        }
+
+        .story-section {
+          flex-direction: column;
+        }
+        .story-image img {
+          height: 220px;
+        }
+
+        /* Service cards stack */
+        .services-list {
+          gap: 20px;
+        }
+        .service-item {
+          flex: 1 1 100%;
+          padding: 16px;
+        }
+        .service-item img {
+          height: 160px;
+        }
+
+        .environment-grid {
+          gap: 16px;
+        }
+        .env-img {
+          flex: 1 1 calc(50% - 16px);
+        }
+        .env-img img {
+          height: 160px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .header-inner {
+          flex-direction: column;
+          text-align: center;
+        }
+        nav {
+          gap: 20px;
+        }
+        .env-img {
+          flex: 1 1 100%;
+        }
+        .service-item img {
+          height: 140px;
+        }
+      }
     </style>
   </head>
   <body>
